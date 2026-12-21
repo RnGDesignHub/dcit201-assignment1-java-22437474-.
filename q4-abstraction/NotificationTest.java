@@ -6,7 +6,9 @@ public class NotificationTest {
         service.add(new EmailNotification("student@example.com", "Your assignment is due soon."));
         service.add(new PushNotification("tok_123456789", "A new faculty notice is available."));
         service.add(new SmsNotification("12345", "Invalid number example."));
+        System.out.println("Push notification is schedulable: " + (serviceIsSchedulable(new PushNotification("tok_123456789", "Push notices are not scheduled."))));
         System.out.printf("Total cost: GHS %.2f%n", service.sendAll());
         service.scheduleAll("2026-12-22 09:00");
     }
+    private static boolean serviceIsSchedulable(Notification notification) { return notification instanceof Schedulable; }
 }
