@@ -22,9 +22,12 @@ Invalid deposit: false
 Wrong PIN withdrawal: false
 Successful withdrawal: true
 Transfer: true
+Transfer to same wallet: false
+Transfer to null wallet: false
 Over-balance withdrawal: false
 Daily-limit withdrawal: false
 PIN change: true
+Wrong old PIN change: false
 Invalid phone caught: Phone number must be 10 digits starting with 0.
 Ama Mensah (024****567): GHS 4500.00
 Kojo Asare (020****321): GHS 1000.00
@@ -47,6 +50,7 @@ Reg: GR-1234-24 | Capacity: 15 | Route: Legon-Madina | 20 km fare: GHS 21.00
 Reg: GR-2222-24 | Capacity: 4 | A/C: Yes | 20 km fare: GHS 60.00
 Reg: AS-3456-24 | Capacity: 45 | Company: STC | 20 km fare: GHS 60.00
 Reg: BA-4567-24 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: Yes | 20 km fare: GHS 135.00
+VIP bus company: VIP Jeoun
 ```
 
 Class hierarchy:
@@ -87,6 +91,7 @@ C003 | Esi Owusu | Commission | Pay: GHS 2500.00
 Esi Owusu sold GHS 10000.0.
 I004 | Yaw Boateng | Intern | Pay: GHS 1200.00
 Yaw Boateng is on a fixed amount.
+160-hour employee: H005 | Nana Osei | Hourly | Pay: GHS 4000.00
 Total payroll: GHS 13075.00
 10% bonus: GHS 437.50
 15% bonus: GHS 656.25
@@ -105,6 +110,7 @@ java NotificationTest
 Sample output:
 
 ```text
+Push notification is schedulable: false
 SMS to 0241234567: This SMS is deliberately longer... (GHS 0.10)
 Email to student@example.com: Your assignment is due soon. (GHS 0.00)
 Push to tok_123456789: A new faculty notice is availab... (GHS 0.00)
@@ -124,4 +130,4 @@ Notification is abstract; cannot be instantiated
 
 ## AI use
 
-Complete this statement accurately before submission: **I used [AI tool / no AI tool]. It helped with the testing i always forget the commands and i have to consult Ai for that most ofthen .**
+I used ChatGPT to help write and check the Java code, prepare the README, and remember the commands for compiling and running the programs. I reviewed the generated code and ran each test program.
