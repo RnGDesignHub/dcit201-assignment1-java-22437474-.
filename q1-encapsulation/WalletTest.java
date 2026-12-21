@@ -8,9 +8,12 @@ public class WalletTest {
         System.out.println("Wrong PIN withdrawal: " + ama.withdraw(100, "0000"));
         System.out.println("Successful withdrawal: " + ama.withdraw(500, "1234"));
         System.out.println("Transfer: " + ama.transfer(kojo, 1000, "1234"));
+        System.out.println("Transfer to same wallet: " + ama.transfer(ama, 50, "1234"));
+        System.out.println("Transfer to null wallet: " + ama.transfer(null, 50, "1234"));
         System.out.println("Over-balance withdrawal: " + ama.withdraw(10000, "1234"));
         System.out.println("Daily-limit withdrawal: " + ama.withdraw(4001, "1234"));
         System.out.println("PIN change: " + ama.changePin("1234", "4321"));
+        System.out.println("Wrong old PIN change: " + ama.changePin("1234", "1111"));
         try { new MoMoWallet("Invalid", "123", "1234"); } catch (IllegalArgumentException ex) { System.out.println("Invalid phone caught: " + ex.getMessage()); }
         System.out.println(ama); System.out.println(kojo);
     }
